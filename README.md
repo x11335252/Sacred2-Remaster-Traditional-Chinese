@@ -2,8 +2,11 @@
 
 本專案為 **Sacred 2 Remaster（聖域 2 復刻版）** 的**台灣正體中文（繁體中文）**在地化補丁，基於遊戲最新版本原檔結構重新建構，並附帶 Windows 一鍵安裝與還原工具。
 
-> **對應遊戲版本**：`CL22266_RelWithDebInfo`（可於遊戲根目錄 `version.txt` 確認）  
-> **遊戲語言設定**：請將 Steam 遊戲語言保持為 **英文（English）**，本補丁會替換 `locale\en_UK` 與介面回退字型。
+> **對應遊戲版本**：
+> - **官方版本／更新日期**：Steam 預設公開版 `Patch 7.1`（`2026-11-26` 更新）
+> - **Steam App ID / 組建 ID（Build ID）**：`3906660` / `26790094`
+> - **遊戲內部版本（`version.txt`）**：`CL22266_RelWithDebInfo`
+> - **遊戲語言設定**：請將 Steam 遊戲語言保持為 **英文（English）**，本補丁會替換 `locale\en_UK` 與介面回退字型。
 
 ---
 
