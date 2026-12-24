@@ -1,0 +1,7 @@
+# 暫存與打包產物
+*.zip
+*.log
+_test_sandbox/
+custom_font/*.ttf
+custom_font/*.otf
+custom_font/*.ttc

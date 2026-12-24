@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<suixml version="0.0.1.0">
+
+	<!-- the Name-Attribute must be the internal font name -->
+	
+	<Fonts>
+    <Font Name="Microsoft JhengHei" File="SacredFont_01.ttf"/> 
+    <Font Name="Microsoft JhengHei" File="SacredFont_02.ttf"/>
+  </Fonts>
+
+	<!-- here you can use symbolic/aliased names for fonts -->
+	
+	<FontGroups>
+    <FontGroup Name="CaptionFontGroup">
+      "Microsoft JhengHei"
+    </FontGroup>
+    <FontGroup Name="TextFontGroup">
+      "Microsoft JhengHei"
+    </FontGroup>
+	</FontGroups>
+
+</suixml>
