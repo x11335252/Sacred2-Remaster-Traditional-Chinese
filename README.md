@@ -102,6 +102,6 @@ Sacred2-Remaster-Traditional-Chinese/
 
 ## 📝 致謝與聲明
 
-- 翻譯底本參考既有社群簡體漢化補丁，經 OpenCC `s2twp` 繁體化、台灣遊戲用語校對，並依 `Sacred 2 Remaster` 最新版本原檔結構重建與補譯。
+- 翻譯底本參考自遊俠網社群簡體中文漢化補丁（原始來源：[遊俠網《聖域 2 重置版》簡體中文漢化補丁](https://patch.ali213.net/showpatch/298405.html)），感謝原漢化團隊的貢獻；本專案在此基礎上經 OpenCC `s2twp` 繁體化、台灣遊戲用語校對，並依 `Sacred 2 Remaster` 最新版本原檔結構重建與補譯。
 - 本專案僅提供非營利社群繁體中文化補丁與安裝腳本，遊戲本體與所有原始素材之著作權皆歸原開發商與發行商所有。
 - 若在遊戲中發現任何翻譯錯誤、遺漏或新版更新相容性問題，歡迎至 [Issues](https://github.com/x11335252/Sacred2-Remaster-Traditional-Chinese/issues) 回報！
